@@ -1,0 +1,65 @@
+# TickerTiles for Grok Build
+
+TickerTiles explains the US stock market in chat. Ask why a stock moved and get TickerTiles' own explanation of the
+day's notable moves, with a dated link to the numbers. See how much of a stock's move on any session was the market,
+its sector or the company itself, and where a stock or fund stands technically as of the last close. Build and change
+your own TickerTiles watchlists and dashboards by asking; they appear in the TickerTiles iPhone app within seconds.
+
+This repository holds the plugin manifest and its documentation. The server is a hosted service run by TickerTiles.
+
+## Install
+
+- From the Grok Build marketplace: search **TickerTiles** and install.
+- Or open this link in Grok Build: `cursor://anysphere.cursor-deeplink/mcp/install?name=tickertiles&config=eyJ1cmwiOiJodHRwczovL21jcC50aWNrZXJ0aWxlcy5jb20vbWNwIn0%3D` (the same link is a button on
+  [mcp.tickertiles.com/help](https://mcp.tickertiles.com/help)).
+- Or add the server yourself:
+
+```json
+{
+  "mcpServers": {
+    "tickertiles": {
+      "type": "http",
+      "url": "https://mcp.tickertiles.com/mcp"
+    }
+  }
+}
+```
+
+## Sign in
+
+Sign-in is OAuth 2.1 with PKCE. Grok Build registers itself (dynamic client registration), so there is no API key or
+client ID to configure. Sign in with Apple, Google, or the email and password of your TickerTiles account, then choose
+**Allow**. New to TickerTiles? Signing in with Apple or Google makes your account as you connect. A free account is
+enough to start; the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
+
+## What agents can do
+
+- Tell you why a US stock moved, or what moved today and why, in TickerTiles' own words, with a dated link to the page
+  with the numbers.
+- Show how much of a US stock's move was the market, its sector or the company, for any trading day.
+- Say where a stock or fund stands technically as of the last close, in words.
+- Measure volatility, drawdown, beta and correlation on figures you bring.
+- Create watchlists, rename them, and add or remove tickers (US-listed stocks and ETFs).
+- Build dashboards from TickerTiles tile types such as charts and tables, and change or remove tiles.
+- List and open your watchlists and dashboards, and link to TickerTiles market heatmaps and stock pages.
+
+## What it doesn't do
+
+- It doesn't trade, hold money or see brokerage accounts.
+- Prices and live market data stay in the TickerTiles app and on tickertiles.com; answers in chat are words, with links.
+- It changes only what you ask for, and your AI app asks before anything is deleted.
+
+## Privacy, terms and support
+
+- Privacy: [tickertiles.com/privacy](https://tickertiles.com/privacy/). TickerTiles never keeps your conversation; for each
+  request it keeps a record of which AI app called which tool and how it ended, for 180 days.
+- Terms: [tickertiles.com/terms](https://tickertiles.com/terms/).
+- Help: [mcp.tickertiles.com/help](https://mcp.tickertiles.com/help). Support:
+  [tickertiles.com/contact](https://tickertiles.com/contact/).
+
+## License
+
+The manifest and documentation in this repository are MIT licensed (see `LICENSE`). The hosted service at
+`https://mcp.tickertiles.com/mcp` and its source code are TickerTiles' own and are not covered by that license; use of the service is
+subject to the [TickerTiles terms](https://tickertiles.com/terms/). The logo in `assets/logo.png` is the TickerTiles app
+icon.
