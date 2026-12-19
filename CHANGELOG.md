@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 (2026-12-19)
+
+- The Claude plugin icon sits where the Claude plugin directory looks for it. The README no longer names the logo file.
+  No change to the server or its tools.
+
 ## 1.0.3 (2026-12-18)
 
 - The same server packaged for Claude (`.claude-plugin/plugin.json`, `.mcp.json`) and Gemini CLI
