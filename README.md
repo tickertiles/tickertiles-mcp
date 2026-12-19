@@ -1,4 +1,4 @@
-# TickerTiles for Grok Build
+# TickerTiles
 
 TickerTiles explains the US stock market in chat. Ask why a stock moved and get TickerTiles' own explanation of the
 day's notable moves, with a dated link to the numbers. See how much of a stock's move on any session was the market,
@@ -12,6 +12,9 @@ This repository holds the plugin manifest and its documentation. The server is a
 - From the Grok Build marketplace: search **TickerTiles** and install.
 - Or open this link in Grok Build: `cursor://anysphere.cursor-deeplink/mcp/install?name=tickertiles&config=eyJ1cmwiOiJodHRwczovL21jcC50aWNrZXJ0aWxlcy5jb20vbWNwIn0%3D` (the same link is a button on
   [mcp.tickertiles.com/help](https://mcp.tickertiles.com/help)).
+- Claude Code: `/plugin install tickertiles --marketplace tickertiles/tickertiles-mcp`. In Claude chat, add the
+  TickerTiles connector from Claude's directory.
+- Gemini CLI: `gemini extensions install https://github.com/tickertiles/tickertiles-mcp`.
 - Or add the server yourself:
 
 ```json
@@ -27,7 +30,7 @@ This repository holds the plugin manifest and its documentation. The server is a
 
 ## Sign in
 
-Sign-in is OAuth 2.1 with PKCE. Grok Build registers itself (dynamic client registration), so there is no API key or
+Sign-in is OAuth 2.1 with PKCE. Your AI app registers itself (dynamic client registration), so there is no API key or
 client ID to configure. Sign in with Apple, Google, or the email and password of your TickerTiles account, then choose
 **Allow**. New to TickerTiles? Signing in with Apple or Google makes your account as you connect. A free account is
 enough to start; the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
