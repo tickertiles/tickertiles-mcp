@@ -12,8 +12,8 @@ This repository holds the plugin manifest and its documentation. The server is a
 - From the Grok Build marketplace: search **TickerTiles** and install.
 - Or open this link in Grok Build: `cursor://anysphere.cursor-deeplink/mcp/install?name=tickertiles&config=eyJ1cmwiOiJodHRwczovL21jcC50aWNrZXJ0aWxlcy5jb20vbWNwIn0%3D` (the same link is a button on
   [mcp.tickertiles.com/help](https://mcp.tickertiles.com/help)).
-- Claude Code: `/plugin install tickertiles --marketplace tickertiles/tickertiles-mcp`. In Claude chat, add the
-  TickerTiles connector from Claude's directory.
+- Claude Code: `/plugin marketplace add tickertiles/tickertiles-mcp`, then `/plugin install tickertiles@tickertiles`. In
+  Claude chat, add the TickerTiles connector from Claude's directory.
 - Gemini CLI: `gemini extensions install https://github.com/tickertiles/tickertiles-mcp`.
 - Or add the server yourself:
 
@@ -64,4 +64,4 @@ enough to start; the Free plan keeps one dashboard of three tiles, and watchlist
 
 The manifest and documentation in this repository are MIT licensed (see `LICENSE`). The hosted service at
 `https://mcp.tickertiles.com/mcp` and its source code are TickerTiles' own and are not covered by that license; use of the service is
-subject to the [TickerTiles terms](https://tickertiles.com/terms/). The logo is the TickerTiles app icon.
+subject to the [TickerTiles terms](https://tickertiles.com/terms/).
