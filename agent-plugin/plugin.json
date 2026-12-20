@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tickertiles",
+  "version": "1.0.6",
+  "description": "Why a US stock moved and how much of the move was the market, its theme, its industry, style factors or the company itself; technicals as of the last close; and your own TickerTiles watchlists and dashboards, built by asking. No prices in chat, no trading.",
+  "author": {
+    "name": "TickerTiles",
+    "email": "team@tickertiles.com",
+    "url": "https://tickertiles.com"
+  },
+  "homepage": "https://tickertiles.com/?ref=copilot",
+  "repository": "https://github.com/tickertiles/tickertiles-mcp",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "stocks",
+    "us-stocks",
+    "stock-market",
+    "why-it-moved",
+    "move-breakdown",
+    "technicals",
+    "watchlists",
+    "dashboards",
+    "mcp"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "tickertiles": {
+      "type": "streamable-http",
+      "url": "https://mcp.tickertiles.com/mcp"
+    }
+  }
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6, GitHub Copilot manifest (2026-12-20)
+
+- Adds an Agent Plugins 1.0.0 manifest in `agent-plugin/` (`plugin.json` and `mcp.json`) for GitHub Copilot: VS Code, the
+  Copilot CLI and the Copilot app. Same server and tools, same version. The manifests at the repository root are unchanged.
+
 ## 1.0.6 (2026-12-20)
 
 - Descriptions name the five-part move breakdown the server answers since 2026-12-20: the market, a theme where a stock

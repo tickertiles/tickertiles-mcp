@@ -22,6 +22,8 @@ This repository holds the plugin manifest and its documentation. The server is a
   too. Google currently offers custom apps to personal accounts in the US.
 - Grok: at [grok.com/connectors](https://grok.com/connectors), choose New Connector → Custom and paste
   `https://mcp.tickertiles.com/mcp`.
+- GitHub Copilot in VS Code: run **MCP: Add Server** from the Command Palette, choose HTTP and paste
+  `https://mcp.tickertiles.com/mcp`. An Agent Plugins manifest for Copilot lives in [`agent-plugin/`](agent-plugin/).
 - Or add the server yourself:
 
 ```json
