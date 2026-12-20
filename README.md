@@ -17,6 +17,11 @@ This repository holds the plugin manifest and its documentation. The server is a
   before that, `/plugin marketplace add tickertiles/tickertiles-mcp`, then `/plugin install tickertiles@tickertiles`).
   In Claude chat, add the TickerTiles connector from Claude's directory.
 - Gemini CLI: `gemini extensions install https://github.com/tickertiles/tickertiles-mcp`.
+- Gemini app: on the web at [gemini.google.com](https://gemini.google.com), open Settings → Connected Apps → Custom apps →
+  Add a custom app, paste `https://mcp.tickertiles.com/mcp`, choose Next and sign in. It then works in the Gemini mobile app
+  too. Google currently offers custom apps to personal accounts in the US.
+- Grok: at [grok.com/connectors](https://grok.com/connectors), choose New Connector → Custom and paste
+  `https://mcp.tickertiles.com/mcp`.
 - Or add the server yourself:
 
 ```json
