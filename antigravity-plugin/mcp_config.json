@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "tickertiles": {
+      "serverUrl": "https://mcp.tickertiles.com/mcp"
+    }
+  }
+}

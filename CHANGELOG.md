@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6, Antigravity plugin (2026-12-20)
+
+- Adds an Antigravity plugin in `antigravity-plugin/` (`plugin.json`, `mcp_config.json`, README and logo) for the
+  Antigravity app, CLI and IDE. Same server and tools, same version. The manifests at the repository root are unchanged.
+
 ## 1.0.6, GitHub Copilot manifest (2026-12-20)
 
 - Adds an Agent Plugins 1.0.0 manifest in `agent-plugin/` (`plugin.json` and `mcp.json`) for GitHub Copilot: VS Code, the

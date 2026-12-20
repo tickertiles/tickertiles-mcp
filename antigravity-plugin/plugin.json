@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tickertiles",
+  "displayName": "TickerTiles",
+  "version": "1.0.6",
+  "description": "Why a US stock moved, and how much of the move was the market, its theme, its industry, style factors or the company itself; technicals and your watchlists.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What moved in the US stock market today, and why?",
+    "How much of Apple's latest move was the market, and how much was Apple itself?",
+    "Where does Microsoft stand technically as of the last close?"
+  ],
+  "author": {
+    "name": "TickerTiles",
+    "url": "https://tickertiles.com"
+  },
+  "homepage": "https://tickertiles.com/?ref=antigravity",
+  "repository": "https://github.com/tickertiles/tickertiles-mcp",
+  "license": "MIT",
+  "keywords": [
+    "finance",
+    "stocks",
+    "us-stocks",
+    "stock-market",
+    "why-it-moved",
+    "move-breakdown",
+    "technicals",
+    "watchlists",
+    "dashboards",
+    "mcp"
+  ]
+}
