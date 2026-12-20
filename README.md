@@ -12,8 +12,9 @@ This repository holds the plugin manifest and its documentation. The server is a
 - From the Grok Build marketplace: search **TickerTiles** and install.
 - Or open this link in Grok Build: `cursor://anysphere.cursor-deeplink/mcp/install?name=tickertiles&config=eyJ1cmwiOiJodHRwczovL21jcC50aWNrZXJ0aWxlcy5jb20vbWNwIn0%3D` (the same link is a button on
   [mcp.tickertiles.com/help](https://mcp.tickertiles.com/help)).
-- Claude Code: `/plugin marketplace add tickertiles/tickertiles-mcp`, then `/plugin install tickertiles@tickertiles`. In
-  Claude chat, add the TickerTiles connector from Claude's directory.
+- Claude Code: `/plugin install tickertiles --marketplace tickertiles/tickertiles-mcp` (Claude Code 2.1.275 or later;
+  before that, `/plugin marketplace add tickertiles/tickertiles-mcp`, then `/plugin install tickertiles@tickertiles`).
+  In Claude chat, add the TickerTiles connector from Claude's directory.
 - Gemini CLI: `gemini extensions install https://github.com/tickertiles/tickertiles-mcp`.
 - Or add the server yourself:
 

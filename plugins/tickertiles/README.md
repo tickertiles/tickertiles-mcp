@@ -5,33 +5,12 @@ day's notable moves, with a dated link to the numbers. See how much of a stock's
 its sector or the company itself, and where a stock or fund stands technically as of the last close. Build and change
 your own TickerTiles watchlists and dashboards by asking; they appear in the TickerTiles iPhone app within seconds.
 
-This folder holds the Claude plugin manifest and its documentation. The server is a hosted service run by TickerTiles.
+## Your TickerTiles account
 
-## Install
+The plugin works with your TickerTiles account, whether you made it in the app or with Apple or Google. A free account
+is enough to start: the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
 
-- Claude Code: `/plugin marketplace add tickertiles/tickertiles-mcp`, then `/plugin install tickertiles@tickertiles`.
-- Claude chat: add the TickerTiles connector from Claude's directory.
-- Or add the server yourself:
-
-```json
-{
-  "mcpServers": {
-    "tickertiles": {
-      "type": "http",
-      "url": "https://mcp.tickertiles.com/mcp"
-    }
-  }
-}
-```
-
-## Sign in
-
-Sign-in is OAuth 2.1 with PKCE. Your AI app registers itself (dynamic client registration), so there is no API key or
-client ID to configure. Sign in with Apple, Google, or the email and password of your TickerTiles account, then choose
-**Allow**. New to TickerTiles? Signing in with Apple or Google makes your account as you connect. A free account is
-enough to start; the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
-
-## What agents can do
+## What it can do
 
 - Tell you why a US stock moved, or what moved today and why, in TickerTiles' own words, with a dated link to the page
   with the numbers.
@@ -46,7 +25,7 @@ enough to start; the Free plan keeps one dashboard of three tiles, and watchlist
 
 - It doesn't trade, hold money or see brokerage accounts.
 - Prices and live market data stay in the TickerTiles app and on tickertiles.com; answers in chat are words, with links.
-- It changes only what you ask for, and your AI app asks before anything is deleted.
+- It changes only what you ask for, and Claude asks before anything is deleted.
 
 ## Privacy, terms and support
 
@@ -58,6 +37,5 @@ enough to start; the Free plan keeps one dashboard of three tiles, and watchlist
 
 ## License
 
-The manifest and documentation in this folder are MIT licensed (see `LICENSE`). The hosted service at
-`https://mcp.tickertiles.com/mcp` and its source code are TickerTiles' own and are not covered by that license; use of the service is
-subject to the [TickerTiles terms](https://tickertiles.com/terms/).
+The plugin's own text is MIT licensed. The TickerTiles service and its source code are TickerTiles' own and are not
+covered by that license; use of the service is subject to the [TickerTiles terms](https://tickertiles.com/terms/).
