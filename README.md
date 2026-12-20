@@ -37,6 +37,13 @@ client ID to configure. Sign in with Apple, Google, or the email and password of
 **Allow**. New to TickerTiles? Signing in with Apple or Google makes your account as you connect. A free account is
 enough to start; the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
 
+### Grok Build cloud agents
+
+Cloud agents don't use your editor's sign-in. In the Grok Build web app at [cursor.com/agents](https://cursor.com/agents),
+add TickerTiles (`https://mcp.tickertiles.com/mcp`) from the MCP dropdown and sign in once when asked. Each person signs
+in for themselves, including when a team admin adds TickerTiles for the team. Until you sign in there, cloud runs skip
+TickerTiles' tools.
+
 ## What agents can do
 
 - Tell you why a US stock moved, or what moved today and why, in TickerTiles' own words, with a dated link to the page
