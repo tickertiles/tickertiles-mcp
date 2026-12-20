@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6 (2026-12-20)
+
+- Descriptions name the five-part move breakdown the server answers since 2026-12-20: the market, a theme where a stock
+  has one, its industry, style factors and the company itself, for a stock's latest session and for its past week, month
+  and quarter. Earlier sessions keep the market, sector and company. Versions align at 1.0.6 for Claude Code, Grok
+  Build and Gemini CLI. No change to the server's address or its tools.
+
 ## 1.0.5 (2026-12-20)
 
 - The Claude plugin's README describes the plugin only, without setup steps, as Claude's plugin directory asks. Setup

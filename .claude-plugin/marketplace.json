@@ -5,14 +5,14 @@
     "email": "team@tickertiles.com"
   },
   "metadata": {
-    "description": "TickerTiles for Claude: why US stocks moved, move breakdowns, technicals, and your own watchlists and dashboards."
+    "description": "TickerTiles for Claude: why US stocks moved, five-part move breakdowns, technicals, and your own watchlists and dashboards."
   },
   "plugins": [
     {
       "name": "tickertiles",
       "source": "./plugins/tickertiles",
-      "description": "Why a US stock moved and how much of the move was the market, its sector or the company, technicals as of the last close, and your own TickerTiles watchlists and dashboards, built by asking. No prices in chat, no trading.",
-      "version": "1.0.5",
+      "description": "Why a US stock moved and how much of the move was the market, its theme, its industry, style factors or the company itself; technicals as of the last close; and your own TickerTiles watchlists and dashboards, built by asking. No prices in chat, no trading.",
+      "version": "1.0.6",
       "author": {
         "name": "TickerTiles"
       },

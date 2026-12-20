@@ -1,8 +1,9 @@
 # TickerTiles
 
 TickerTiles explains the US stock market in chat. Ask why a stock moved and get TickerTiles' own explanation of the
-day's notable moves, with a dated link to the numbers. See how much of a stock's move on any session was the market,
-its sector or the company itself, and where a stock or fund stands technically as of the last close. Build and change
+day's notable moves, with a dated link to the numbers. See how much of a stock's latest move was the market, its
+theme, its industry, style factors or the company itself (the same breakdown the TickerTiles app shows), how its past
+week, month and quarter break down, and where a stock or fund stands technically as of the last close. Build and change
 your own TickerTiles watchlists and dashboards by asking; they appear in the TickerTiles iPhone app within seconds.
 
 ## Your TickerTiles account
@@ -14,7 +15,9 @@ is enough to start: the Free plan keeps one dashboard of three tiles, and watchl
 
 - Tell you why a US stock moved, or what moved today and why, in TickerTiles' own words, with a dated link to the page
   with the numbers.
-- Show how much of a US stock's move was the market, its sector or the company, for any trading day.
+- Break a US stock's latest move into the market, its theme (where it has one), its industry, style factors such as
+  momentum and size, and the company itself, and do the same for its past week, month and quarter. Earlier sessions
+  show the market, its sector and the company.
 - Say where a stock or fund stands technically as of the last close, in words.
 - Measure volatility, drawdown, beta and correlation on figures you bring.
 - Create watchlists, rename them, and add or remove tickers (US-listed stocks and ETFs).
