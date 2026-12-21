@@ -42,7 +42,9 @@ This repository holds the plugin manifest and its documentation. The server is a
 Sign-in is OAuth 2.1 with PKCE. Your AI app registers itself (dynamic client registration), so there is no API key or
 client ID to configure. Sign in with Apple, Google, or the email and password of your TickerTiles account, then choose
 **Allow**. New to TickerTiles? Signing in with Apple or Google makes your account as you connect. A free account is
-enough to start; the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
+enough to start: it covers the latest session with a daily allowance of data answers (watchlist and dashboard requests
+don't count), one dashboard of three tiles and unlimited watchlists. Earlier sessions, the past week, month and
+quarter, and a larger allowance depend on your TickerTiles plan.
 
 ### Grok Build cloud agents
 

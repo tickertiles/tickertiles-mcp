@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6, what a free account covers (2026-12-20)
+
+- The READMEs say what a free TickerTiles account covers in AI apps: the latest session, a daily allowance of data
+  answers (watchlist and dashboard requests don't count), one dashboard of three tiles and unlimited watchlists.
+  Earlier sessions, the past week, month and quarter, and a larger allowance depend on the account's plan. No
+  manifest changes.
+
 ## 1.0.6, Antigravity plugin (2026-12-20)
 
 - Adds an Antigravity plugin in `antigravity-plugin/` (`plugin.json`, `mcp_config.json`, README and logo) for the

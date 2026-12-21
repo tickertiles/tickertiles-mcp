@@ -9,7 +9,9 @@ your own TickerTiles watchlists and dashboards by asking; they appear in the Tic
 ## Your TickerTiles account
 
 The plugin works with your TickerTiles account, whether you made it in the app or with Apple or Google. A free account
-is enough to start: the Free plan keeps one dashboard of three tiles, and watchlists are unlimited on every plan.
+is enough to start: it covers the latest session with a daily allowance of data answers (watchlist and dashboard
+requests don't count), one dashboard of three tiles and unlimited watchlists. Earlier sessions, the past week, month
+and quarter, and a larger allowance depend on your TickerTiles plan.
 
 ## What it can do
 
