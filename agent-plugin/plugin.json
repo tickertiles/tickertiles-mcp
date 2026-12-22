@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "tickertiles",
-  "version": "1.0.8",
-  "description": "Find out why a US stock moved, in plain words, and how much of the move was the market, its theme, its industry, style factors or the company itself. Five routines: why did it move, why my list moved, before the open, after the close, and build a dashboard. Also technicals as of the last close, and your own TickerTiles watchlists and dashboards. No prices in chat, no trading, no investment advice.",
+  "version": "1.1.0",
+  "description": "Find out why a US stock moved, in plain words, and how much of the move was the market, its theme, its industry, style factors or the company itself; what a company filed with the SEC and who reports owning it. Nine routines: why did it move, why my list moved, what changed, before the open, after the close, check a company, who owns it, find companies, and build a dashboard. Also technicals as of the last close, and your own TickerTiles watchlists and dashboards. No live prices in chat, no trading, no investment advice.",
   "author": {
     "name": "TickerTiles",
     "email": "team@tickertiles.com",
@@ -18,6 +18,11 @@
     "stock-market",
     "why-it-moved",
     "move-breakdown",
+    "sec-filings",
+    "insider-transactions",
+    "13f",
+    "financial-statements",
+    "etf-holdings",
     "technicals",
     "watchlists",
     "dashboards",

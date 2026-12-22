@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 (2026-12-22)
+
+- TickerTiles now answers from SEC filings as well: what a company filed, its growth, margins, cash flow and debt as it
+  reported them, which companies filed something in common, and who reports owning a stock. It also says what changed on a
+  list of stocks, searches explained moves by reason, and shows what a fund holds and how much two funds overlap.
+- Four new routines: what changed, check a company, who owns it and find companies. The portable plugin carries all nine.
+- The descriptions and READMEs say what is new and what a free account covers, and all versions align at 1.1.0.
+- No change to the server's address or to sign-in.
+
 ## 1.0.8 (2026-12-22)
 
 - The portable plugin in `agent-plugin/` now carries the five routines, a README and an icon, so any app that reads Agent

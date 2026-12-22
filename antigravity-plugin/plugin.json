@@ -2,13 +2,13 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tickertiles",
   "displayName": "TickerTiles",
-  "version": "1.0.6",
-  "description": "Why a US stock moved, and how much of the move was the market, its theme, its industry, style factors or the company itself; technicals and your watchlists.",
+  "version": "1.1.0",
+  "description": "Why a US stock moved, and how much of the move was the market, its theme, its industry, style factors or the company itself; what companies file with the SEC and who reports owning them; technicals and your watchlists.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What moved in the US stock market today, and why?",
     "How much of Apple's latest move was the market, and how much was Apple itself?",
-    "Where does Microsoft stand technically as of the last close?"
+    "What has Apple filed with the SEC lately, and which of its officers and directors sold the most stock?"
   ],
   "author": {
     "name": "TickerTiles",
@@ -24,6 +24,11 @@
     "stock-market",
     "why-it-moved",
     "move-breakdown",
+    "sec-filings",
+    "insider-transactions",
+    "13f",
+    "financial-statements",
+    "etf-holdings",
     "technicals",
     "watchlists",
     "dashboards",
