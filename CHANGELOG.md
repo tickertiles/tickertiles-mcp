@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.7 (Grok Build)
+
+- Five routines as skills in `skills/`: why did it move, why my list moved, before the open, after the close, and build a
+  dashboard. They answer in words with dated links.
+- The Grok Build description leads with why a stock moved, shows what to ask and says what a free account covers. No
+  change to the server's address or its tools.
+
 ## 1.0.6, what a free account covers (2026-12-20)
 
 - The READMEs say what a free TickerTiles account covers in AI apps: the latest session, a daily allowance of data

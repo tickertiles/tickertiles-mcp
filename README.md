@@ -8,6 +8,14 @@ your own TickerTiles watchlists and dashboards by asking; they appear in the Tic
 
 This repository holds the plugin manifest and its documentation. The server is a hosted service run by TickerTiles.
 
+## Try asking
+
+- "Why did NVDA move?"
+- "Why did my watchlist move, and what did those stocks have in common?"
+- "Give me a stock market recap: what moved today, and why?"
+- "Get me ready for the open."
+- "Build a dashboard from my watchlist."
+
 ## Install
 
 - From the Grok Build marketplace: search **TickerTiles** and install.
