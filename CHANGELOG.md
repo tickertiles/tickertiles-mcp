@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.1 (2026-12-22)
+
+- Each of the nine routines now says how to connect TickerTiles when its tools aren't there yet, so a routine copied on
+  its own still works.
+- No change to the server's address, its tools or sign-in.
+
 ## 1.1.0 (2026-12-22)
 
 - TickerTiles now answers from SEC filings as well: what a company filed, its growth, margins, cash flow and debt as it

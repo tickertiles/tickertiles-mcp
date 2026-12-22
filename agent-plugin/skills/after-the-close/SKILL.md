@@ -8,6 +8,9 @@ description: "Recap the stock market after the close: notable moves from the ses
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
+If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
+address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+
 1. **The day's moves.** Call `movers_explained` with `limit` 10. Its `session` is the date those moves belong to. In
    the first half hour or so after the close it can still be the day before: say today's explanations aren't ready yet
    and name the session you have.

@@ -8,6 +8,9 @@ description: Get a picture of a US company from its own SEC filings, with growth
 Answer from the TickerTiles tools only. The source is the company's own SEC filings, each one dated and linked. There is
 no share price here, so no P/E, yield or market value.
 
+If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
+address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+
 1. **The figures.** Call `get_company_financials` with one ticker, or up to five to compare. It gives the last fiscal
    year, the twelve months to the latest quarter, that quarter, and the balance sheet. For a longer run of one company
    ask again with `detail` set to `statements`, and for its lines of business with `segments`.

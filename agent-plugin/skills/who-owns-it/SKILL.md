@@ -8,6 +8,9 @@ description: See which large investment managers report owning a US stock, from 
 Answer from the TickerTiles tools only. The source is SEC 13F filings: the long US positions large managers report each
 quarter, up to 45 days after it ends. They are a dated record, not what a manager holds today.
 
+If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
+address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+
 - **A stock.** Call `get_13f_ownership` with its `ticker`. Give the quarter's end date, how many managers report it
   (`holders`) and how many of them are active (`activeHolders`), how many active ones started and ended a position
   (`newHolders`, `soldOut`), and the first few of `largestActiveHolders` with the day each filed. That list leaves out

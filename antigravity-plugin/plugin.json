@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "tickertiles",
   "displayName": "TickerTiles",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Why a US stock moved, and how much of the move was the market, its theme, its industry, style factors or the company itself; what companies file with the SEC and who reports owning them; technicals and your watchlists.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [

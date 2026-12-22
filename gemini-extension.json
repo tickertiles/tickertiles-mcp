@@ -1,6 +1,6 @@
 {
   "name": "tickertiles",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Why a US stock moved and how much of the move was the market, its theme, its industry, style factors or the company itself; what a company filed with the SEC, its financials as filed and who reports owning it; what a fund holds; technicals as of the last close; and your own TickerTiles watchlists and dashboards, built by asking. No live prices in chat, no trading.",
   "mcpServers": {
     "tickertiles": {

@@ -5,6 +5,9 @@ description: "Build a stock dashboard from a watchlist or a few tickers: a chart
 
 # Build a dashboard
 
+If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
+address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+
 1. **Get the stocks.** Use the tickers the user named, or call `list_watchlists` and use the list they mean. If they have
    no list, ask for a few tickers and offer to save them with `create_watchlist`.
 2. **Check what the account holds.** Call `whoami` for how many dashboards and tiles it keeps and which tile types it
