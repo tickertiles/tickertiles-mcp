@@ -1,6 +1,6 @@
 ---
 name: before-the-open
-description: Get a morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use before the market opens, or when the user asks for a morning brief on their stocks.
+description: "Get a morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use before the market opens, or when the user asks for a morning brief on their stocks."
 ---
 
 # Before the open

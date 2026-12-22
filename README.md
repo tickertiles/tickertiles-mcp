@@ -31,7 +31,9 @@ This repository holds the plugin manifest and its documentation. The server is a
 - Grok: at [grok.com/connectors](https://grok.com/connectors), choose New Connector → Custom and paste
   `https://mcp.tickertiles.com/mcp`.
 - GitHub Copilot in VS Code: run **MCP: Add Server** from the Command Palette, choose HTTP and paste
-  `https://mcp.tickertiles.com/mcp`. An Agent Plugins manifest for Copilot lives in [`agent-plugin/`](agent-plugin/).
+  `https://mcp.tickertiles.com/mcp`.
+- Apps that read Agent Plugins 1.0.0: the portable plugin, with the same five routines, lives in
+  [`agent-plugin/`](agent-plugin/).
 - Or add the server yourself:
 
 ```json

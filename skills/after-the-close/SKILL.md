@@ -1,6 +1,6 @@
 ---
 name: after-the-close
-description: Recap the stock market after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user asks for a market recap, a daily wrap or what moved in the stock market today.
+description: "Recap the stock market after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user asks for a market recap, a daily wrap or what moved in the stock market today."
 ---
 
 # After the close

@@ -1,6 +1,6 @@
 ---
 name: build-a-dashboard
-description: Build a stock dashboard from a watchlist or a few tickers: a chart comparing returns, a table and a grid, for the TickerTiles iPhone app. Use when the user wants a stock dashboard, a stock chart or one place to follow their stocks.
+description: "Build a stock dashboard from a watchlist or a few tickers: a chart comparing returns, a table and a grid, for the TickerTiles iPhone app. Use when the user wants a stock dashboard, a stock chart or one place to follow their stocks."
 ---
 
 # Build a dashboard

@@ -18,6 +18,19 @@ percentages are on the linked pages.
    company), the `dominant` one, and TickerTiles' reason (`sentence`) when it wrote one. If `moves` is empty, the
    session just closed: call `why_did_it_move` with the same symbols and no date, and name each row's own date.
 
+## Reading the breakdowns together
+
+- A share is the size of one part's pull in that stock alone, and the shares add up to 1 whichever way the parts pushed. Don't
+  add or average shares across stocks. When a stock's parts pushed opposite ways, say which pulled hardest and which pushed
+  back, never that a part "was 60% of the move".
+- Stocks whose `dominant` part is the same industry or theme `name` are one story. Tell it once, list the stocks, then
+  name the ones that went the other way.
+- Stocks where the market was dominant moved with everything else. Put them together and don't look for a reason in each.
+- Stocks where the company part was dominant are the separate stories. Give each its own line, with its reason first, and
+  say so when `unusual` is `unusual` or `rare` for that stock.
+- When `materiality` is small, the shares mostly describe noise. Gather those stocks in one line that says they barely moved.
+- Rows marked `five-part` and other rows come from different models. Don't compare shares between them.
+
 ## Answer
 
 - Start with one sentence: how the list moved and the main thing its stocks shared, if anything, naming the session
@@ -28,7 +41,7 @@ percentages are on the linked pages.
   the breakdown, give both and leave it at that.
 - One line per stock: direction, driver, the reason if there is one, and its link. With no `sentence`, say
   TickerTiles has no written reason for it and give the breakdown.
-- Say a stock moved "with the market", never that the market led it. If `materiality` is small, say it barely moved.
+- Say a stock moved "with the market", never that the market led it.
 - Credit TickerTiles once, and point to the links for the percentages.
 
 Call it a breakdown of the move. Report what happened: no advice to buy, sell or hold, and no forecast. The only

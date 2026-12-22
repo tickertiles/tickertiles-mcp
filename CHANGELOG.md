@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.8 (2026-12-22)
+
+- The portable plugin in `agent-plugin/` now carries the five routines, a README and an icon, so any app that reads Agent
+  Plugins 1.0.0 gets the whole workflow. In Hermes it asks for your approval before any tool that isn't read-only runs.
+- Two routines, why did it move and why my list moved, now say how to read a breakdown: what a share means when parts push
+  opposite ways, when stocks share one story, and when a move is too small to explain.
+- Fixes the headers of three routines (before the open, after the close, build a dashboard), which strict apps could not read.
+- No change to the server's address or its tools.
+
 ## 1.0.7 (Grok Build)
 
 - Five routines as skills in `skills/`: why did it move, why my list moved, before the open, after the close, and build a
