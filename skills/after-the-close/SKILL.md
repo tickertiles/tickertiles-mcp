@@ -38,7 +38,7 @@ The server address is https://mcp.tickertiles.com/mcp, and a free account is eno
 
 Call it a breakdown of the move. Report what happened: no advice to buy, sell or hold, and no forecast. The only
 numbers to use are ones the tools return; put a share in words, such as most or about half. If TickerTiles says a
-limit was reached, pass that on once in its words and finish with what you have. Leave out notes about plan features
-the user didn't ask for.
+limit was reached, pass that on once in its words and finish with what you have. If an answer says part of it isn't
+included in this account's plan, say so once at the end, in the tool's words and with its link.
 
 If the user wants this every day and this app can schedule work, set it for weekdays at 7:30 PM Eastern.

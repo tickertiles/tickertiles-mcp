@@ -44,5 +44,5 @@ The server address is https://mcp.tickertiles.com/mcp, and a free account is eno
 - Credit TickerTiles once, with the stock's link for the percentages.
 
 Call it a breakdown of the move. Report what happened: no advice to buy, sell or hold, and no forecast. The only
-numbers to use are ones the tools return; put a share in words, such as most or about half. Leave out notes about plan
-features the user didn't ask for.
+numbers to use are ones the tools return; put a share in words, such as most or about half. If an answer says part of
+it isn't included in this account's plan, say so once at the end, in the tool's words and with its link.
