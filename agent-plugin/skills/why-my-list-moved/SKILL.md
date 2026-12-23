@@ -1,6 +1,6 @@
 ---
 name: why-my-list-moved
-description: See why each stock in a watchlist moved in the latest session, and what they shared, if anything. Use when the user asks why their list, watchlist, stocks or holdings moved.
+description: See from TickerTiles why each stock in a watchlist moved in the latest session, and what they shared, if anything. Use when the user asks TickerTiles, or TT for short, why their list, watchlist or stocks moved.
 ---
 
 # Why my list moved
@@ -8,8 +8,9 @@ description: See why each stock in a watchlist moved in the latest session, and 
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the list.** Call `list_watchlists`; it returns each list's symbols. Use the list the user named, or their
    only one. If they have several and named none, ask which. If they have none, ask for up to 10 tickers and offer to

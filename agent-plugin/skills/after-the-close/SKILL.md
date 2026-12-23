@@ -1,6 +1,6 @@
 ---
 name: after-the-close
-description: "Recap the stock market after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user asks for a market recap, a daily wrap or what moved in the stock market today."
+description: "Recap the stock market with TickerTiles after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user asks TickerTiles, or TT for short, for a market recap, a daily wrap or what moved today."
 ---
 
 # After the close
@@ -8,8 +8,9 @@ description: "Recap the stock market after the close: notable moves from the ses
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **The day's moves.** Call `movers_explained` with `limit` 10. Its `session` is the date those moves belong to. In
    the first half hour or so after the close it can still be the day before: say today's explanations aren't ready yet
@@ -39,4 +40,7 @@ numbers to use are ones the tools return; put a share in words, such as most or 
 limit was reached, pass that on once in its words and finish with what you have. Leave out notes about plan features
 the user didn't ask for.
 
-If the user wants this every day and this app can schedule work, set it for weekdays at 7:30 PM Eastern.
+If the user wants this every day and this app can schedule work, set it for weekdays at 7:30 PM Eastern. In an app that
+asks before each tool, such as Hermes, nobody can approve one during a scheduled run. So before scheduling, call each of
+these once in chat and have the user choose "Always" for it: `movers_explained`, `list_watchlists`,
+`get_move_attribution` and `why_did_it_move`.

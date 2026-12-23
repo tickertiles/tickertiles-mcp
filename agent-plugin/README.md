@@ -19,8 +19,15 @@ linked answers from the filings.
 | `after-the-close` | "What moved in the stock market today, and why?" | The session's notable moves, then how your list did |
 | `build-a-dashboard` | "Build a dashboard from my watchlist." | A chart, a table and a grid in the TickerTiles iPhone app |
 
-In an app that can schedule work, ask for `before-the-open` on weekdays at 8:30 AM Eastern or `after-the-close` at
-7:30 PM Eastern.
+Name TickerTiles when you ask, or TT for short, such as "Ask TT why NVDA moved", so your app picks the right routine.
+
+In an app that can schedule work, ask for `before-the-open` on weekdays at 8:30 AM Eastern or `after-the-close` at 7:30
+PM Eastern. In Hermes, nobody can approve a tool during a scheduled run. Before you schedule one, ask Hermes in chat to
+call each of its tools once, and choose "Always" each time:
+
+- `before-the-open`: `list_watchlists`, `get_technicals`, `get_move_attribution`, `why_did_it_move` and
+  `movers_explained`
+- `after-the-close`: `movers_explained`, `list_watchlists`, `get_move_attribution` and `why_did_it_move`
 
 The routines use TickerTiles' own tools, so you can also ask in your own words: where a stock or fund stands technically
 as of the last close, what a fund holds, or to make a watchlist and change it.
@@ -42,9 +49,9 @@ TickerTiles' sign-in page in your browser.
   you. The service supplies the list of tools when your app connects, so a pinned copy of this package doesn't fix it.
 - Answers enter your chat, so they reach the AI model your app uses.
 - Sign-in is OAuth 2.1 with PKCE. Your app keeps the sign-in; there is no API key to paste.
-- Reading tools are marked read-only. Tools that create or change your TickerTiles watchlists and dashboards are not, and
-  tools that delete are marked as destructive. In Hermes, the package asks for your approval before any tool that isn't
-  read-only runs.
+- Reading tools are marked read-only. Tools that create or change your TickerTiles watchlists and dashboards are not,
+  and tools that delete are marked as destructive. The package marks the server untrusted, so Hermes asks for your
+  approval before every tool, reading tools included, until you choose "Session" or "Always" for that tool.
 - It doesn't trade, hold money, see brokerage accounts or give investment advice. Answers about moves are words with links,
   the figures in answers about filings come from SEC filings, and live prices stay in the TickerTiles app and on
   tickertiles.com.

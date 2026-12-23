@@ -1,6 +1,6 @@
 ---
 name: before-the-open
-description: "Get a morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use before the market opens, or when the user asks for a morning brief on their stocks."
+description: "Get a TickerTiles morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use when the user asks TickerTiles, or TT for short, for a morning brief on their stocks or to get them ready for the open."
 ---
 
 # Before the open
@@ -8,8 +8,9 @@ description: "Get a morning brief for the stock market open: how each stock in a
 Answer from the TickerTiles tools only. They read completed sessions and have no premarket prices, so never describe
 this morning's trading.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the list.** Call `list_watchlists`; it returns each list's symbols. Use the list the user named, or their
    only one. If they have several and named none, use the first and say which. If they have none, ask for up to 10
@@ -40,4 +41,7 @@ Give no advice to buy, sell or hold, and no forecast for the day. The only numbe
 put a share in words, such as most or about half. If TickerTiles says a limit was reached, pass that on once in its
 words and finish with what you have. Leave out notes about plan features the user didn't ask for.
 
-If the user wants this every day and this app can schedule work, set it for weekdays at 8:30 AM Eastern.
+If the user wants this every day and this app can schedule work, set it for weekdays at 8:30 AM Eastern. In an app that
+asks before each tool, such as Hermes, nobody can approve one during a scheduled run. So before scheduling, call each of
+these once in chat and have the user choose "Always" for it: `list_watchlists`, `get_technicals`,
+`get_move_attribution`, `why_did_it_move` and `movers_explained`.

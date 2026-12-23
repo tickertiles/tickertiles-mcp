@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.2, the portable plugin (2026-12-22)
+
+- In `agent-plugin/`, each routine now answers when you ask TickerTiles by name, or TT for short, and says that the data
+  comes from TickerTiles' service, with a daily limit on free accounts and paid plans for more.
+- Corrects the approval note: in Hermes you are asked before every tool, reading tools included, until you choose
+  "Session" or "Always" for it. The 1.0.8 note below said otherwise.
+- Says what a scheduled run needs in Hermes: choose "Always" for the routine's tools first.
+- No change to the other packages, the server's address, its tools or sign-in.
+
 ## 1.1.1 (2026-12-22)
 
 - Each of the nine routines now says how to connect TickerTiles when its tools aren't there yet, so a routine copied on

@@ -1,6 +1,6 @@
 ---
 name: check-a-company
-description: Get a picture of a US company from its own SEC filings, with growth, margins, cash flow and debt, what it filed lately, insider trades and how its risk factors changed. Use when the user asks how a company is doing, wants its financials, compares two or three companies, or asks what it filed.
+description: Get a picture of a US company from TickerTiles, based on its own SEC filings, with growth, margins, cash flow and debt, what it filed lately, insider trades and how its risk factors changed. Use when the user asks TickerTiles, or TT for short, how a company is doing, for its financials, to compare two or three companies, or what one filed.
 ---
 
 # Check a company
@@ -8,8 +8,10 @@ description: Get a picture of a US company from its own SEC filings, with growth
 Answer from the TickerTiles tools only. The source is the company's own SEC filings, each one dated and linked. There is
 no share price here, so no P/E, yield or market value.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start. When TT is the stock the user is asking about,
+it means Trane Technologies.
 
 1. **The figures.** Call `get_company_financials` with one ticker, or up to five to compare. It gives the last fiscal
    year, the twelve months to the latest quarter, that quarter, and the balance sheet. For a longer run of one company

@@ -1,6 +1,6 @@
 ---
 name: why-did-it-move
-description: Find out why a US stock moved, and how much was the market, its industry or the company itself. Use when the user asks why a stock is up or down, such as "Why did NVDA move?", or wants a stock move explained.
+description: Find out from TickerTiles why a US stock moved, and how much was the market, its industry or the company itself. Use when the user asks TickerTiles, or TT for short, why a stock is up or down, such as "Ask TickerTiles why NVDA moved".
 ---
 
 # Why did it move
@@ -8,8 +8,10 @@ description: Find out why a US stock moved, and how much was the market, its ind
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start. When TT is the stock the user is asking about,
+it means Trane Technologies.
 
 1. **Read the move.** Call `get_move_attribution` with the tickers the user named, up to 10, and no date. Use each
    stock's newest row: its session `date`, the direction, the layers (market, industry or sector, theme, style,

@@ -1,6 +1,6 @@
 ---
 name: who-owns-it
-description: See which large investment managers report owning a US stock, from SEC 13F filings, and how that changed over recent quarters. Use when the user asks who owns a stock, whether funds are buying or selling it, or what a manager such as Berkshire Hathaway holds.
+description: See in TickerTiles which large investment managers report owning a US stock, from SEC 13F filings, and how that changed over recent quarters. Use when the user asks TickerTiles, or TT for short, who owns a stock, whether funds are buying or selling it, or what a manager such as Berkshire Hathaway holds.
 ---
 
 # Who owns it
@@ -8,8 +8,10 @@ description: See which large investment managers report owning a US stock, from 
 Answer from the TickerTiles tools only. The source is SEC 13F filings: the long US positions large managers report each
 quarter, up to 45 days after it ends. They are a dated record, not what a manager holds today.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
+its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
+https://mcp.tickertiles.com/mcp, and a free account is enough to start. When TT is the stock the user is asking about,
+it means Trane Technologies.
 
 - **A stock.** Call `get_13f_ownership` with its `ticker`. Give the quarter's end date, how many managers report it
   (`holders`) and how many of them are active (`activeHolders`), how many active ones started and ended a position

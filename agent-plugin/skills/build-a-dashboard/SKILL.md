@@ -1,11 +1,12 @@
 ---
 name: build-a-dashboard
-description: "Build a stock dashboard from a watchlist or a few tickers: a chart comparing returns, a table and a grid, for the TickerTiles iPhone app. Use when the user wants a stock dashboard, a stock chart or one place to follow their stocks."
+description: "Build a TickerTiles stock dashboard from a watchlist or a few tickers: a chart comparing returns, a table and a grid, for the TickerTiles iPhone app. Use when the user asks TickerTiles, or TT for short, for a stock dashboard, a stock chart or one place to follow their stocks."
 ---
 
 # Build a dashboard
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
+The dashboard and its data come from TickerTiles' hosted service, which has a daily limit on free accounts and paid
+plans for more. If its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
 address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the stocks.** Use the tickers the user named, or call `list_watchlists` and use the list they mean. If they have
