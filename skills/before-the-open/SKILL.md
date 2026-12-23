@@ -8,8 +8,10 @@ description: "Get a morning brief for the stock market open: how each stock in a
 Answer from the TickerTiles tools only. They read completed sessions and have no premarket prices, so never describe
 this morning's trading.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+If the TickerTiles tools aren't available, or the app says TickerTiles needs a sign-in, tell the user to connect
+TickerTiles in this app and sign in. In Grok Build, give them these steps, even if the editor already shows TickerTiles as
+connected: open Customize in the sidebar of the Agents Window, find TickerTiles, choose Sign In, then start a new chat.
+The server address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the list.** Call `list_watchlists`; it returns each list's symbols. Use the list the user named, or their
    only one. If they have several and named none, use the first and say which. If they have none, ask for up to 10

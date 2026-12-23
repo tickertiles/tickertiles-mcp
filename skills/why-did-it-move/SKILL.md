@@ -8,8 +8,10 @@ description: Find out why a US stock moved, and how much was the market, its ind
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+If the TickerTiles tools aren't available, or the app says TickerTiles needs a sign-in, tell the user to connect
+TickerTiles in this app and sign in. In Grok Build, give them these steps, even if the editor already shows TickerTiles as
+connected: open Customize in the sidebar of the Agents Window, find TickerTiles, choose Sign In, then start a new chat.
+The server address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Read the move.** Call `get_move_attribution` with the tickers the user named, up to 10, and no date. Use each
    stock's newest row: its session `date`, the direction, the layers (market, industry or sector, theme, style,

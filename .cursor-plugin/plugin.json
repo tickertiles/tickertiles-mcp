@@ -1,7 +1,7 @@
 {
   "name": "tickertiles",
   "displayName": "TickerTiles",
-  "version": "1.1.1",
+  "version": "1.1.4",
   "description": "Find out why a US stock moved, what the company filed and who reports owning it, in plain words. TickerTiles breaks a move down into the market, its industry or sector and the company itself, plus its theme and style factors where they apply, with a written reason for notable moves. Ask \"Why did NVDA move?\", \"Why did my watchlist move?\", \"What moved in the stock market today, and why?\" or \"Which institutions report owning Microsoft?\" Also: SEC filings, results dates and insider trades, dated and linked; company financials as filed, with growth, margins, cash flow and debt; 13F ownership by quarter; what a fund holds and how two funds overlap; technicals as of the last close; and watchlists and dashboards for the TickerTiles iPhone app. For investing, finance research or keeping up with stocks you own. A free account covers the latest session, and SEC filings for five large companies; earlier sessions, other companies' filings and more answers a day depend on your TickerTiles plan. Every answer links its source: no trading, no investment advice.",
   "author": {
     "name": "TickerTiles",

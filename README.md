@@ -64,6 +64,12 @@ Meta and NVIDIA, one dashboard of three tiles and unlimited watchlists. Earlier 
 quarter, other companies' filings and financials, the full list from a company search, a manager's 13F book and a larger
 allowance depend on your TickerTiles plan.
 
+### If a Grok Build chat asks you to sign in again
+
+Grok Build's editor and its chats can keep separate sign-ins, so a chat may say that TickerTiles needs a sign-in while the
+editor shows it as connected. Open **Customize** in the sidebar of the Agents Window, find TickerTiles, choose **Sign In**,
+then start a new chat.
+
 ### Grok Build cloud agents
 
 Cloud agents don't use your editor's sign-in. In the Grok Build web app at [cursor.com/agents](https://cursor.com/agents),

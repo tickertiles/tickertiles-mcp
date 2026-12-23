@@ -8,8 +8,10 @@ description: Catch up on a list of stocks since a date, with the ones that had a
 Answer from the TickerTiles tools only. They give the direction, the reason and each part's share of a move; the
 percentages are on the linked pages.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+If the TickerTiles tools aren't available, or the app says TickerTiles needs a sign-in, tell the user to connect
+TickerTiles in this app and sign in. In Grok Build, give them these steps, even if the editor already shows TickerTiles as
+connected: open Customize in the sidebar of the Agents Window, find TickerTiles, choose Sign In, then start a new chat.
+The server address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the names.** Use the tickers the user gave. If they asked about a saved list, pass its name as `watchlist`;
    `list_watchlists` names them. If they gave neither, ask for up to 25 tickers.

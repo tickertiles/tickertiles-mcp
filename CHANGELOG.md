@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.4 (2026-12-22)
+
+- Each of the nine routines now gives the sign-in steps for Grok Build, where the editor and the chat can keep separate
+  sign-ins. The README has the same steps.
+- For Grok Build and Gemini CLI. No change to the other packages, the server's address, its tools or sign-in.
+
 ## 1.1.3, the portable plugin (2026-12-22)
 
 - In `agent-plugin/`, the routines also answer to AskT, AskTT, ask T and ask TT, next to TickerTiles and TT.

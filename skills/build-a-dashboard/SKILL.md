@@ -5,8 +5,10 @@ description: "Build a stock dashboard from a watchlist or a few tickers: a chart
 
 # Build a dashboard
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+If the TickerTiles tools aren't available, or the app says TickerTiles needs a sign-in, tell the user to connect
+TickerTiles in this app and sign in. In Grok Build, give them these steps, even if the editor already shows TickerTiles as
+connected: open Customize in the sidebar of the Agents Window, find TickerTiles, choose Sign In, then start a new chat.
+The server address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Get the stocks.** Use the tickers the user named, or call `list_watchlists` and use the list they mean. If they have
    no list, ask for a few tickers and offer to save them with `create_watchlist`.

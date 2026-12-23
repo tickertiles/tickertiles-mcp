@@ -8,8 +8,10 @@ description: Find US companies by what they filed with the SEC, such as insiders
 Answer from the TickerTiles tools only. The source is SEC filings, each one dated and linked. This finds companies that
 filed something. It does not rank them, score them or say which are worth buying.
 
-If the TickerTiles tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server
-address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
+If the TickerTiles tools aren't available, or the app says TickerTiles needs a sign-in, tell the user to connect
+TickerTiles in this app and sign in. In Grok Build, give them these steps, even if the editor already shows TickerTiles as
+connected: open Customize in the sidebar of the Agents Window, find TickerTiles, choose Sign In, then start a new chat.
+The server address is https://mcp.tickertiles.com/mcp, and a free account is enough to start.
 
 1. **Turn the question into conditions.** `find_companies` takes one to three, and a company must meet all of them.
    - `insiders`: three or more officers or directors `buying` or `selling` in the last 7 to 30 days (30 by default).
