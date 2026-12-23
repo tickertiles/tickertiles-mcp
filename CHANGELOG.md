@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.3, the portable plugin (2026-12-22)
+
+- In `agent-plugin/`, the routines also answer to AskT, AskTT, ask T and ask TT, next to TickerTiles and TT.
+- They say that TT and T, asked about as stocks, are Trane Technologies and AT&T.
+- No change to the other packages, the server's address, its tools or sign-in.
+
 ## 1.1.2, the portable plugin (2026-12-22)
 
 - In `agent-plugin/`, each routine now answers when you ask TickerTiles by name, or TT for short, and says that the data

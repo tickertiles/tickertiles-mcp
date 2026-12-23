@@ -1,6 +1,6 @@
 ---
 name: find-companies
-description: Find US companies in TickerTiles by what they filed with the SEC, such as insiders buying together, a 13D stake, an auditor change, a late report or a 10-K that discusses tariffs. Use when the user asks TickerTiles, or TT for short, which companies filed, disclosed or have something, rather than about one stock.
+description: Find US companies in TickerTiles by what they filed with the SEC, such as insiders buying together, a 13D stake, an auditor change, a late report or a 10-K that discusses tariffs. Use when the user calls TickerTiles (also TT, AskT, AskTT, ask T or ask TT) and asks which companies filed, disclosed or have something, rather than about one stock.
 ---
 
 # Find companies

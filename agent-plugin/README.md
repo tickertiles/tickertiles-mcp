@@ -9,17 +9,18 @@ linked answers from the filings.
 
 | Routine | Ask | What you get |
 |---|---|---|
-| `why-did-it-move` | "Why did NVDA move?" | The reason, and which part of the move was largest |
-| `why-my-list-moved` | "Why did my watchlist move?" | Each stock grouped by what drove it, and what they shared |
-| `what-changed` | "What did I miss on my stocks?" | Which names had a notable move, why, and which stayed quiet |
-| `check-a-company` | "How is Microsoft doing?" | Growth, margins, cash flow and debt as filed, and what it filed lately |
-| `who-owns-it` | "Which institutions report owning Microsoft?" | Who reports owning it, and how many started or ended a position |
-| `find-companies` | "Which companies have several insiders buying?" | The companies that filed it, dated and linked |
-| `before-the-open` | "Get me ready for the open." | How each stock finished the last session, why, and one technical reading |
-| `after-the-close` | "What moved in the stock market today, and why?" | The session's notable moves, then how your list did |
-| `build-a-dashboard` | "Build a dashboard from my watchlist." | A chart, a table and a grid in the TickerTiles iPhone app |
+| `why-did-it-move` | "TT why did NVDA move?" | The reason, and which part of the move was largest |
+| `why-my-list-moved` | "TT why did my watchlist move?" | Each stock grouped by what drove it, and what they shared |
+| `what-changed` | "TT what did I miss on my stocks?" | Which names had a notable move, why, and which stayed quiet |
+| `check-a-company` | "TT how is Microsoft doing?" | Growth, margins, cash flow and debt as filed, and what it filed lately |
+| `who-owns-it` | "TT which institutions report owning Microsoft?" | Who reports owning it, and how many started or ended a position |
+| `find-companies` | "TT which companies have several insiders buying?" | The companies that filed it, dated and linked |
+| `before-the-open` | "TT get me ready for the open." | How each stock finished the last session, why, and one technical reading |
+| `after-the-close` | "TT what moved in the stock market today, and why?" | The session's notable moves, then how your list did |
+| `build-a-dashboard` | "TT build a dashboard from my watchlist." | A chart, a table and a grid in the TickerTiles iPhone app |
 
-Name TickerTiles when you ask, or TT for short, such as "Ask TT why NVDA moved", so your app picks the right routine.
+Start with a name for TickerTiles so your app picks the right routine: TickerTiles, TT, AskT, AskTT, ask T or ask TT.
+Capitals don't matter. For example, "tt why did nvda move".
 
 In an app that can schedule work, ask for `before-the-open` on weekdays at 8:30 AM Eastern or `after-the-close` at 7:30
 PM Eastern. In Hermes, nobody can approve a tool during a scheduled run. Before you schedule one, ask Hermes in chat to

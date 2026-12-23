@@ -1,6 +1,6 @@
 ---
 name: what-changed
-description: Catch up with TickerTiles on a list of stocks since a date, with the ones that had a notable move, why, and the ones that stayed quiet. Use when the user asks TickerTiles, or TT for short, what changed or what they missed on their stocks, since Friday, this week or while they were away.
+description: Catch up with TickerTiles on a list of stocks since a date, with the ones that had a notable move, why, and the ones that stayed quiet. Use when the user calls TickerTiles (also TT, AskT, AskTT, ask T or ask TT) and asks what changed or what they missed on their stocks, since Friday, this week or while they were away.
 ---
 
 # What changed
@@ -10,8 +10,8 @@ percentages are on the linked pages.
 
 The data comes from TickerTiles' hosted service, which has a daily limit on free accounts and paid plans for more. If
 its tools aren't available, tell the user to connect TickerTiles in this app and sign in. The server address is
-https://mcp.tickertiles.com/mcp, and a free account is enough to start. When TT is the stock the user is asking about,
-it means Trane Technologies.
+https://mcp.tickertiles.com/mcp, and a free account is enough to start. When the user asks about TT or T as a stock,
+that is Trane Technologies or AT&T.
 
 1. **Get the names.** Use the tickers the user gave. If they asked about a saved list, pass its name as `watchlist`;
    `list_watchlists` names them. If they gave neither, ask for up to 25 tickers.

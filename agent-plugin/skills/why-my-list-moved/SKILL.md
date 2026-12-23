@@ -1,6 +1,6 @@
 ---
 name: why-my-list-moved
-description: See from TickerTiles why each stock in a watchlist moved in the latest session, and what they shared, if anything. Use when the user asks TickerTiles, or TT for short, why their list, watchlist or stocks moved.
+description: See from TickerTiles why each stock in a watchlist moved in the latest session, and what they shared, if anything. Use when the user calls TickerTiles (also TT, AskT, AskTT, ask T or ask TT) and asks why their list, watchlist or stocks moved.
 ---
 
 # Why my list moved

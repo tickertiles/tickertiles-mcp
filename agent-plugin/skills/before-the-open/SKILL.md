@@ -1,6 +1,6 @@
 ---
 name: before-the-open
-description: "Get a TickerTiles morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use when the user asks TickerTiles, or TT for short, for a morning brief on their stocks or to get them ready for the open."
+description: "Get a TickerTiles morning brief for the stock market open: how each stock in a watchlist finished the last session and why, plus one technical reading. No premarket prices. Use when the user calls TickerTiles (also TT, AskT, AskTT, ask T or ask TT) and asks for a morning brief on their stocks or to get them ready for the open."
 ---
 
 # Before the open

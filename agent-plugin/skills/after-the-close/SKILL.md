@@ -1,6 +1,6 @@
 ---
 name: after-the-close
-description: "Recap the stock market with TickerTiles after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user asks TickerTiles, or TT for short, for a market recap, a daily wrap or what moved today."
+description: "Recap the stock market with TickerTiles after the close: notable moves from the session and why they happened, then how the user's watchlist did. Use when the user calls TickerTiles (also TT, AskT, AskTT, ask T or ask TT) and asks for a market recap, a daily wrap or what moved today."
 ---
 
 # After the close
